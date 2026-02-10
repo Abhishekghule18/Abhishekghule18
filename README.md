@@ -17,6 +17,8 @@
     <img src="./assets/about_abhi.gif" alt="About Me Terminal GIF"/>
 </div>
 
+---
+
 ### 👨‍💻 About Me
 
 Software Engineer focused on building scalable backend APIs and  
@@ -43,11 +45,17 @@ clean, maintainable frontend experiences for enterprise systems.
 
 ## 🧩 Key Work Highlights
 
-- 🔐 Role-based access & authorization systems  
-- 📊 Retention & Notification workflows (UI + API)  
-- ⚡ Optimized APIs for performance & scalability  
-- 🧪 Strong focus on testing, reviews & clean architecture  
-- 🏆 Hackathon 3rd Place – Automated Deployment Tool (.NET)  
+- 🏗️ Architected and optimized high-throughput **ASP.NET Core microservices & REST APIs** for SaaS archiving and eDiscovery platforms, improving data retrieval performance by **30%** and reducing API latency by **15%**  
+- 🔄 Redesigned large-scale **email ingestion pipelines** using DFS staging and asynchronous, queue-driven workflows, eliminating ingestion bottlenecks and decoupling optional AI processing  
+- 📦 Built **distributed, fault-tolerant ingestion and indexing workflows**, supporting workloads of up to **1 PB of data**  
+- 🔍 Implemented **ElasticSearch-based indexing and search services**, improving query relevance and significantly reducing search response times  
+- ⚡ Applied **Redis caching, SQL query tuning, and database indexing strategies**, achieving up to **40% reduction in response times**  
+- 🔐 Designed and implemented **role-based access control (RBAC)** with secure authentication and authorization for admin and self-service workflows  
+- 🚀 Automated **CI/CD pipelines** using Azure DevOps and Docker, improving release reliability and reducing operational effort by **20%**  
+- 📊 Developed **monitoring dashboards and alerts with Grafana**, enabling proactive detection of performance and reliability issues  
+- 🤝 Actively contributed to **code reviews, system design discussions, and mentoring junior engineers**, promoting clean architecture and best practices
+- 🔐 Role-based access & authorization systems.  
+- 🏆 Hackathon 3rd Place – Automated Deployment Tool (.NET).  
 
 ---
 
