@@ -10,7 +10,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=600&color=0D6EFD&width=600&lines=Hi%2C+I'm+Abhishek+Ghule;Software+Engineer+%7C+Full+Stack+Developer;.NET+%7C+Angular+%7C+Azure+%7C+SQL" />
 </a>
 <div>
-    <img src="./assets/ag_terminal.gif" alt="About Me Terminal GIF"/>
+    <img src="./assets/about_abhi.gif" alt="About Me Terminal GIF"/>
 </div>
 ---
 
