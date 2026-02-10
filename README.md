@@ -35,11 +35,17 @@ clean, maintainable frontend experiences for enterprise systems.
 
 [![My Skills](https://skillicons.dev/icons?i=dotnet,cs,angular,ts,js,azure,react,vue,mysql,cpp,git,github,java,nodejs,grafana,postman,gitlab,docker,jenkins)](https://skillicons.dev)
 
+.NET • C# • Angular • TypeScript • JavaScript • Azure • React • Vue • MySQL • C++ • Git • GitHub • Java • Node.js • Grafana • Postman • GitLab • Docker • Jenkins
+
+
 ---
 
 ## 📚 Currently Exploring
 
 [![Learning](https://skillicons.dev/icons?i=graphql,kafka,redis,aws,redux,nginx)](https://skillicons.dev)
+
+GraphQL • Kafka • Redis • AWS • Redux • Nginx
+
 
 ---
 
@@ -54,8 +60,7 @@ clean, maintainable frontend experiences for enterprise systems.
 - 🚀 Automated **CI/CD pipelines** using Azure DevOps and Docker, improving release reliability and reducing operational effort by **20%**  
 - 📊 Developed **monitoring dashboards and alerts with Grafana**, enabling proactive detection of performance and reliability issues  
 - 🤝 Actively contributed to **code reviews, system design discussions, and mentoring junior engineers**, promoting clean architecture and best practices
-- 🔐 Role-based access & authorization systems.  
-- 🏆 Hackathon 3rd Place – Automated Deployment Tool (.NET).  
+- 🏆 **Hackathon 3rd Place** – Automated Deployment Tool (.NET).  
 
 ---
 
