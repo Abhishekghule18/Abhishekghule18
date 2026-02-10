@@ -26,13 +26,13 @@ clean, maintainable frontend experiences for enterprise systems.
 
 ## 🛠️ Main Skills & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=dotnet,cs,angular,ts,js,html,css,azure,sqlserver,mysql,git,github,postman,docker,jenkins)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=dotnet,cs,angular,ts,js,azure,react,vue,mysql,cpp,git,github,java,nodejs,grafana,postman,gitlab,docker,jenkins)](https://skillicons.dev)
 
 ---
 
 ## 📚 Currently Exploring
 
-[![Learning](https://skillicons.dev/icons?i=graphql,kafka,redis,aws)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=graphql,kafka,redis,aws,redux,nginx)](https://skillicons.dev)
 
 ---
 
