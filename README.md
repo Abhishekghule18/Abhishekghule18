@@ -2,6 +2,10 @@
     Hey there, I'm Abhishek Ghule 👋
     Welcome to my GitHub profile README!
     Feel free to take inspiration ✨
+    
+    But may I please ask you to follow me in return? Just a click!
+    You may also want to connect with me on LinkedIn [@abhishekghule](https://www.linkedin.com/in/abhishekghule) :)
+    Thanks in advance ❤️!!  
 -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D6EFD&height=120&section=header"/>
@@ -12,7 +16,6 @@
 <div>
     <img src="./assets/about_abhi.gif" alt="About Me Terminal GIF"/>
 </div>
----
 
 ### 👨‍💻 About Me
 
