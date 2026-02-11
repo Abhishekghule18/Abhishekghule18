@@ -57,7 +57,6 @@ GraphQL • Kafka • Redis • AWS • Redux • Nginx
 - 🔍 Implemented **ElasticSearch-based indexing and search services**, improving query relevance and significantly reducing search response times  
 - ⚡ Applied **Redis caching, SQL query tuning, and database indexing strategies**, achieving up to **40% reduction in response times**  
 - 🔐 Designed and implemented **role-based access control (RBAC)** with secure authentication and authorization for admin and self-service workflows  
-- 🚀 Automated **CI/CD pipelines** using Azure DevOps and Docker, improving release reliability and reducing operational effort by **20%**  
 - 📊 Developed **monitoring dashboards and alerts with Grafana**, enabling proactive detection of performance and reliability issues  
 - 🤝 Actively contributed to **code reviews, system design discussions, and mentoring junior engineers**, promoting clean architecture and best practices
 - 🏆 **Hackathon 3rd Place** – Automated Deployment Tool (.NET).  
