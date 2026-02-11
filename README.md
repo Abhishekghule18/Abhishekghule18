@@ -26,7 +26,7 @@ clean, maintainable frontend experiences for enterprise systems.
 
 - 💼 **Full Stack Developer** — .NET, Angular, SQL Server  
 - ⚙️ Backend-first mindset with microservices & clean architecture  
-- ☁️ Azure, CI/CD pipelines, and production-grade systems  
+- ☁️ Azure and Production-grade systems  
 - 🚀 Growth-oriented, ownership-driven engineer
 
 ---
